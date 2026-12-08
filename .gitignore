@@ -10,4 +10,19 @@ wheels/
 .venv
 
 .env
-LocalVector
+
+# Vector database (large binary files)
+LocalVector/
+
+# Cache databases (generated at runtime)
+evaluation_cache.db
+generation_cache.db
+qa_cache.db
+
+# Generated data files
+rag_raw_results.jsonl
+evaluation_dataset.jsonl
+evaluation_dataset.csv
+
+# Continuation files
+CONTINUE_HERE.md
